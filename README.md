@@ -21,4 +21,4 @@ is named according to the day of AoC it is a solution for, prepended with `aoc-`
 
 ---
 
-<center>Made with 💖 by Lily</center>
+<div align="center">Made with 💖 by Lily</div>
