@@ -12,7 +12,7 @@
 
 ### Building
 
-All solutions in this repository can be built with the standard [Rust build tools](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html#building-and-running-a-cargo-project). Some many require Python.
+All solutions in this repository can be built with the standard [Rust build tools](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html#building-and-running-a-cargo-project). Some may require Python.
 
 ### Structure
 
